@@ -1,0 +1,7 @@
+bs4
+selenium
+
+undetected_chromedriver
+pandas
+requests
+lxml
